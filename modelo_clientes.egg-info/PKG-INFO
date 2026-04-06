@@ -1,0 +1,91 @@
+Metadata-Version: 2.4
+Name: modelo_clientes
+Version: 1.0.0
+Summary: Paquete para modelar clientes en una página de compras
+Author: Victor
+Author-email: vkorne@gmail.com
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.6
+Description-Content-Type: text/markdown
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: requires-python
+Dynamic: summary
+
+# Modelo de Clientes - Victor
+
+Paquete Python para modelar clientes en una página de compras.
+
+## Estructura del Proyecto
+
+```
+TuModeloDeClientes+Victor/
+├── modelo_clientes/                 # Paquete principal
+│   ├── __init__.py                 # Hace que la carpeta sea un paquete
+│   ├── cliente.py                  # Contiene la clase Cliente
+│   └── utils.py                    # Módulo adicional con funciones auxiliares
+├── main.py                         # Programa principal para probar
+├── setup.py                        # Para generar el paquete redistribuible
+└── README.md                       # Este archivo
+```
+
+## Instalación y Uso
+
+### Para probar el programa:
+
+```bash
+python main.py
+```
+
+### Para generar el paquete redistribuible:
+
+```bash
+# Instalar setuptools si no lo tienes
+pip install setuptools
+
+# Generar el paquete
+python setup.py sdist bdist_wheel
+```
+
+Esto creará una carpeta `dist/` con tu paquete comprimido.
+
+## Características
+
+- Clase `Cliente` con atributos básicos (nombre, email, teléfono, dirección)
+- Sistema de historial de compras
+- Puntos de fidelidad
+- Descuento global aplicable a todos los clientes
+- Métodos para realizar compras y canjear puntos
+- Funciones auxiliares para validar emails y formatear nombres
+
+## Ejemplo de Uso
+
+```python
+from modelo_clientes import Cliente
+
+# Crear un cliente
+cliente = Cliente(
+    nombre="juan perez",
+    email="juan@example.com",
+    telefono="555-1234",
+    direccion="Calle Falsa 123, Ciudad"
+)
+
+# Realizar una compra
+monto_final = cliente.realizar_compra(
+    monto=350.00,
+    productos=["Laptop", "Mouse", "Teclado"]
+)
+
+# Mostrar resumen
+cliente.mostrar_resumen()
+```
+
+## Autor
+
+Victor

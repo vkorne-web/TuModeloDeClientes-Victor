@@ -1,0 +1,9 @@
+README.md
+setup.py
+modelo_clientes/__init__.py
+modelo_clientes/cliente.py
+modelo_clientes/utils.py
+modelo_clientes.egg-info/PKG-INFO
+modelo_clientes.egg-info/SOURCES.txt
+modelo_clientes.egg-info/dependency_links.txt
+modelo_clientes.egg-info/top_level.txt
